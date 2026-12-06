@@ -1,0 +1,501 @@
+﻿track_id,title,artist,album,genre,mood,release_year,duration_sec,popularity,danceability,energy,valence,tempo_bpm,loudness_db,explicit,is_live,streams,playlist_adds
+TRK0001,Paper Hearts,Kira Moon,Frozen Echoes,latin,dark,2021,227.0,92.0,0.471,0.152,0.671,107.8,-6.48,False,False,252384.0,474.0
+TRK0002,Lunar Drift,Crimson Harbor,Northern Mirror,pop,energetic,2018,261.0,80.0,0.546,0.226,0.827,118.6,-6.03,False,False,413108.0,232.0
+TRK0003,Waves of Sound,Velvet Orbit,Echo Signal,indie,dark,2025,208.0,36.0,0.636,0.437,0.342,67.9,-1.33,False,False,528552.0,476.0
+TRK0004,Paper Moon,River & Rust,Digital Dreams,jazz,energetic,2025,189.0,6.0,0.799,0.731,0.57,99.0,-9.05,True,False,94595.0,137.0
+TRK0005,Northern Lights,Static Bloom,Golden Lights,folk,energetic,2019,113.0,72.0,0.511,0.652,0.322,142.6,-8.17,False,False,150627.0,160.0
+TRK0006,Solar Dance,Silver Grove,Hidden Signal,rock,energetic,2010,244.0,43.0,,0.665,0.472,102.3,-8.94,False,False,157358.0,482.0
+TRK0007,Paper Hearts,Rhythm Theory,Digital Colors,jazz,melancholic,2016,210.0,100.0,0.275,1.0,0.682,97.3,-6.97,True,False,1252333.0,1089.0
+TRK0008,City of Echoes,Luna Waves,Blue Motion,rock,romantic,2011,169.0,70.0,0.393,0.389,0.541,150.7,-6.55,False,False,707781.0,2499.0
+TRK0009,Echoes in Blue,Static Bloom,Northern Nights,folk,melancholic,2016,221.0,54.0,0.384,0.625,0.223,151.5,-7.63,False,False,1058293.0,1348.0
+TRK0010,Paper Hearts,Luna Waves,Blue Notes,r&b,energetic,2021,189.0,99.0,0.592,0.688,0.244,130.9,-4.78,True,False,71423.0,63.0
+TRK0011,Glass Houses,Velvet Orbit,Crimson Dreams,jazz,calm,2009,191.0,81.0,0.406,0.49,0.23,106.6,-9.04,False,False,105670.0,57.0
+TRK0012,Velvet Orbit,Solar Motif,Amber Signal,indie,uplifting,2013,242.0,46.0,0.494,0.635,0.623,112.0,-5.03,False,False,1120782.0,3366.0
+TRK0013,Static Love,Golden Static,Electric Paths,rock,uplifting,2001,155.0,2.0,0.481,0.326,0.953,97.9,-6.15,False,False,1271200.0,36.0
+TRK0014,Static Love,Golden Static,Lunar Dreams,dance,dark,2019,262.0,10.0,0.541,0.898,0.806,93.1,-7.53,False,False,2078365.0,4745.0
+TRK0015,Silver Lining,Velvet Orbit,Blue Signal,r&b,energetic,2013,152.0,45.0,0.858,0.5,0.122,91.9,-8.29,False,False,72719.0,65.0
+TRK0016,Lunar Drift,Kira Moon,Frozen Colors,electronic,dark,2012,185.0,57.0,0.739,1.0,0.818,102.5,-1.43,False,False,1366385.0,5395.0
+TRK0017,Glass Houses,River & Rust,Paper Motion,indie,dark,2014,302.0,4.0,0.623,0.624,0.717,92.1,-9.54,False,False,203324.0,191.0
+TRK0018,Midnight Signal,The Velvet Echo,Solar Waves,metal,romantic,2005,266.0,13.0,0.537,0.825,0.195,78.9,-6.76,False,False,1713064.0,3326.0
+TRK0019,Solar Dance,Silver Grove,Neon Motion,metal,energetic,2016,219.0,71.0,0.542,0.62,0.456,123.5,-9.38,False,False,18420542.0,64118.0
+TRK0020,Paper Moon,Paper Lanterns,Golden Motion,jazz,uplifting,2020,173.0,76.0,0.679,0.624,0.75,123.9,-3.04,False,True,44334.0,60.0
+TRK0021,Glass Houses,Aurora Keys,Midnight Nights,electronic,melancholic,2009,191.0,3.0,0.725,0.519,0.636,160.5,-5.28,False,False,1161142.0,1666.0
+TRK0022,Dancing With Shadows,Kira Moon,Midnight Paths,r&b,energetic,2003,218.0,51.0,0.457,0.653,0.245,101.3,-9.2,False,False,73941.0,246.0
+TRK0023,Electric Bloom,Neon Drift,Digital Garden,r&b,calm,2010,217.0,9.0,0.627,0.69,0.648,125.4,-6.22,False,False,864102.0,1259.0
+TRK0024,Neon Meadow,Golden Static,Frozen Garden,r&b,melancholic,2005,211.0,73.0,0.254,0.481,0.071,125.8,-6.86,False,False,430435.0,220.0
+TRK0025,Lunar Drift,Echo Field,Frozen Season,pop,energetic,2010,214.0,84.0,0.658,0.606,0.473,111.7,-8.79,False,False,623286.0,1245.0
+TRK0026,Waves of Sound,Echo Field,Midnight Waves,jazz,calm,2016,205.0,87.0,0.757,0.514,0.759,136.6,-5.6,False,False,198222.0,108.0
+TRK0027,Northern Lights,Neon Meadow,Midnight Dreams,r&b,melancholic,2003,150.0,60.0,0.57,1.0,0.524,137.4,-6.53,False,False,1275177.0,4698.0
+TRK0028,Crimson Tide,Kira Moon,Crimson Circuit,dance,uplifting,2020,192.0,63.0,0.947,0.613,0.415,126.2,-6.96,False,True,109843.0,302.0
+TRK0029,Amber Nights,Neon Meadow,Echo Waves,classical,energetic,2006,256.0,93.0,0.461,0.924,0.707,111.6,-7.6,True,False,2117615.0,5380.0
+TRK0030,Paper Moon,Neon Meadow,Lunar Colors,indie,romantic,2024,153.0,62.0,0.659,0.593,0.725,109.1,-6.42,False,False,344491.0,415.0
+TRK0031,Paper Moon,Paper Lanterns,Solar Horizon,classical,uplifting,2019,206.0,45.0,0.614,0.679,0.795,83.8,-6.93,False,False,115502.0,341.0
+TRK0032,Echoes in Blue,Neon Drift,Silent Waves,hip-hop,dark,2007,178.0,76.0,,,0.704,97.9,-7.35,False,False,3123393.0,8965.0
+TRK0033,Paper Hearts,Neon Drift,Northern Colors,rock,uplifting,2015,220.0,60.0,0.599,0.545,0.747,102.4,-9.1,True,True,501783.0,357.0
+TRK0034,Amber Nights,Static Bloom,Lunar Garden,metal,calm,2002,198.0,85.0,0.639,0.67,0.674,89.9,-3.27,False,False,4405655.0,15785.0
+TRK0035,Blue Horizon,Paper Lanterns,Midnight Fields,dance,dark,2002,281.0,53.0,0.773,0.931,0.576,129.0,-10.13,False,False,2070896.0,5235.0
+TRK0036,After the Rain,Neon Drift,Northern Waves,latin,uplifting,2025,238.0,87.0,0.868,0.672,0.539,147.9,-6.43,False,False,224592.0,735.0
+TRK0037,Solar Dance,Silver Grove,Hidden Garden,r&b,calm,2021,156.0,5.0,0.62,0.893,0.47,95.3,-8.3,True,True,492136.0,699.0
+TRK0038,Crimson Tide,Kira Moon,Neon Circuit,pop,melancholic,2004,245.0,4.0,0.767,0.752,0.265,125.1,-3.1,False,False,617319.0,572.0
+TRK0039,Lost in Motion,Rhythm Theory,Velvet Paths,dance,romantic,2007,180.0,10.0,0.494,0.939,0.319,92.1,-9.76,False,False,2896268.0,8569.0
+TRK0040,Brighter Than Before,Nova Pulse,Frozen Season,jazz,melancholic,2005,189.0,56.0,0.758,0.619,0.461,110.4,-9.34,False,False,874379.0,2867.0
+TRK0041,Gravity of You,Solar Motif,Northern Motion,electronic,calm,2010,229.0,71.0,0.483,1.0,0.571,100.7,-9.92,True,False,656004.0,1214.0
+TRK0042,Static Love,The Velvet Echo,Digital Signal,latin,uplifting,2007,193.0,22.0,0.816,0.538,0.823,133.0,-6.69,False,False,433710.0,253.0
+TRK0043,Silver Lining,Neon Drift,Velvet Horizon,metal,uplifting,2008,255.0,16.0,1.0,0.484,0.511,101.0,-10.93,False,False,511134.0,1719.0
+TRK0044,Silent Machines,Neon Drift,Paper Lights,metal,melancholic,2014,180.0,87.0,0.598,0.4,0.731,143.3,-8.7,False,False,2269457.0,2772.0
+TRK0045,Paper Hearts,Golden Static,Northern Signal,electronic,dark,2005,187.0,76.0,0.225,1.0,0.747,111.9,-12.88,True,False,542572.0,915.0
+TRK0046,Velvet Orbit,The Velvet Echo,Silent Lights,dance,melancholic,2023,185.0,65.0,0.521,0.786,0.471,101.8,-6.9,False,True,349935.0,944.0
+TRK0047,Paper Moon,Midnight Circuit,Electric Notes,jazz,dark,2019,190.0,49.0,0.842,0.567,0.645,86.7,-8.75,False,False,290408.0,247.0
+TRK0048,Blue Horizon,Paper Lanterns,Wild Fields,classical,romantic,2020,264.0,43.0,0.72,0.867,0.469,124.3,-11.22,False,False,293860.0,221.0
+TRK0049,City of Echoes,Rhythm Theory,Glass Motion,folk,melancholic,2004,243.0,3.0,0.665,0.761,0.798,140.4,-4.79,False,False,115577.0,68.0
+TRK0050,Lunar Drift,Crimson Harbor,Golden Waves,r&b,energetic,2019,292.0,19.0,0.802,1.0,0.654,124.8,-10.77,False,False,236709.0,878.0
+TRK0051,Static Love,Golden Static,Blue Mirror,hip-hop,romantic,2022,317.0,90.0,0.707,0.336,0.27,174.0,-5.51,False,True,2808784.0,4466.0
+TRK0052,Electric Bloom,Aurora Keys,Paper Nights,electronic,calm,2004,169.0,34.0,0.839,0.58,0.554,153.7,-9.25,True,False,430516.0,1211.0
+TRK0053,Silent Machines,Golden Static,Blue Echoes,indie,calm,2020,218.0,71.0,0.785,0.542,0.866,110.3,-3.5,False,False,1172739.0,4647.0
+TRK0054,Wildfire Heart,Echo Field,Bright Season,dance,calm,2009,162.0,71.0,0.894,0.255,0.482,110.0,-5.63,False,False,35361.0,101.0
+TRK0055,Wildfire Heart,Velvet Orbit,Midnight Motion,metal,uplifting,2021,180.0,31.0,0.685,0.831,0.614,129.7,-10.02,False,True,1009678.0,2360.0
+TRK0056,After the Rain,Rhythm Theory,Bright Garden,indie,energetic,2012,187.0,21.0,0.783,0.579,0.635,97.0,-9.79,False,False,452486.0,1051.0
+TRK0057,Amber Nights,Solar Motif,Velvet Nights,metal,dark,2021,167.0,70.0,0.565,0.771,0.302,147.2,-5.99,False,False,318194.0,579.0
+TRK0058,Gravity of You,River & Rust,Amber Hours,metal,uplifting,2003,168.0,10.0,0.512,1.0,0.627,127.0,-8.16,True,False,659380.0,1714.0
+TRK0059,Static Love,Blue Meridian,Velvet Voices,indie,energetic,2010,209.0,50.0,0.927,0.563,0.227,124.4,-7.92,False,False,313198.0,1208.0
+TRK0060,City of Echoes,River & Rust,Lunar Nights,indie,romantic,2007,160.0,89.0,0.659,0.55,0.389,135.2,-4.32,False,True,52247.0,170.0
+TRK0061,Neon Meadow,Rhythm Theory,Amber Mirror,latin,romantic,2006,253.0,72.0,0.765,0.653,0.746,161.1,-9.37,False,True,1490277.0,2958.0
+TRK0062,Static Love,Nova Pulse,Glass Mirror,classical,melancholic,2008,174.0,77.0,0.642,0.818,0.595,122.3,-7.27,False,False,705964.0,1174.0
+TRK0063,Silent Machines,Silver Grove,Golden Signal,rock,dark,2010,341.0,9.0,0.514,0.522,0.456,115.2,-5.11,True,False,382569.0,1374.0
+TRK0064,Velvet Orbit,Neon Drift,Northern Colors,metal,melancholic,2003,195.0,20.0,0.622,0.51,0.614,155.7,-5.48,True,False,186688.0,182.0
+TRK0065,Northern Lights,River & Rust,Amber Lights,r&b,melancholic,2019,218.0,28.0,0.878,0.831,0.507,142.2,-7.9,False,True,107276.0,373.0
+TRK0066,Golden Hours,Luna Waves,Paper Motion,classical,melancholic,2014,,30.0,0.72,0.702,0.523,110.0,-8.22,False,False,691267.0,963.0
+TRK0067,Neon Meadow,Luna Waves,Hidden Voices,metal,dark,2022,292.0,20.0,0.312,0.242,0.658,118.1,-11.85,False,False,3187620.0,9578.0
+TRK0068,Dancing With Shadows,Luna Waves,Wild Season,latin,romantic,2019,265.0,98.0,0.581,0.397,0.367,122.9,-10.14,False,False,675686.0,2244.0
+TRK0069,Paper Hearts,Violet Noise,Lunar Colors,electronic,melancholic,2004,228.0,17.0,0.941,0.915,0.528,127.0,-6.7,False,False,118062.0,256.0
+TRK0070,Wildfire Heart,Paper Lanterns,Neon Voices,jazz,uplifting,2001,154.0,71.0,0.582,0.706,0.454,84.1,-7.84,False,False,692199.0,812.0
+TRK0071,Lunar Drift,Neon Meadow,Glass Horizon,hip-hop,dark,2011,224.0,59.0,0.296,0.485,0.187,79.4,-7.31,False,False,509570.0,1761.0
+TRK0072,Electric Bloom,Midnight Circuit,Electric Tides,r&b,uplifting,2012,165.0,62.0,0.961,0.598,0.327,95.8,-4.9,False,False,1397853.0,2497.0
+TRK0073,Paper Moon,Static Bloom,Amber Paths,indie,dark,2006,281.0,22.0,0.743,0.633,0.849,93.9,-10.47,False,False,1053266.0,1709.0
+TRK0074,Midnight Signal,Nova Pulse,Blue Fields,indie,melancholic,2021,251.0,31.0,0.607,0.77,0.601,101.9,-8.09,False,True,20244.0,46.0
+TRK0075,City of Echoes,Nova Pulse,Solar Circuit,metal,dark,2015,219.0,61.0,0.553,0.372,0.242,133.9,-7.03,False,False,984379.0,1991.0
+TRK0076,Wildfire Heart,Aurora Keys,Silent Dreams,indie,calm,2020,105.0,30.0,0.815,0.47,0.197,113.8,-9.26,False,False,179185.0,518.0
+TRK0077,Golden Hours,Neon Meadow,Northern Echoes,jazz,calm,2002,171.0,70.0,0.522,0.682,0.496,122.9,-3.92,False,False,113108.0,111.0
+TRK0078,Echoes in Blue,Rhythm Theory,Silent Hours,jazz,melancholic,2022,246.0,4.0,0.827,0.611,0.848,87.4,-5.23,True,False,439186.0,889.0
+TRK0079,Amber Nights,River & Rust,Velvet Circuit,electronic,uplifting,2005,270.0,8.0,0.718,0.739,0.481,106.5,-6.77,False,False,849215.0,3075.0
+TRK0080,City of Echoes,Kira Moon,Frozen Season,rock,romantic,2012,265.0,73.0,0.664,0.396,0.794,132.7,-3.01,False,False,88893.0,56.0
+TRK0081,Rust & Rain,The Velvet Echo,Hidden Mirror,folk,melancholic,2011,143.0,62.0,0.646,0.698,0.594,132.9,-11.25,True,False,1172952.0,2464.0
+TRK0082,Paper Moon,Golden Static,Bright Signal,rock,melancholic,2022,229.0,5.0,0.589,0.837,0.619,99.9,-7.52,True,False,1251274.0,3518.0
+TRK0083,Gravity of You,Kira Moon,Bright Echoes,electronic,calm,2007,261.0,90.0,0.808,0.722,0.239,122.0,-6.58,False,False,569022.0,2052.0
+TRK0084,Crimson Tide,The Velvet Echo,Echo Stories,metal,romantic,2006,140.0,1.0,0.464,0.656,0.717,173.0,-9.79,False,False,208067.0,536.0
+TRK0085,Brighter Than Before,Midnight Circuit,Electric Season,rock,melancholic,2009,215.0,96.0,0.328,0.612,0.45,117.6,-6.75,False,False,183999.0,623.0
+TRK0086,Silver Lining,Neon Meadow,Frozen Dreams,r&b,romantic,2009,227.0,73.0,0.731,0.471,0.701,100.7,-10.27,False,False,1670319.0,2137.0
+TRK0087,Paper Hearts,Crimson Harbor,Frozen Fields,metal,melancholic,2004,201.0,99.0,0.734,0.616,0.349,113.7,-5.77,False,False,102504.0,178.0
+TRK0088,Golden Hours,The Velvet Echo,Bright Horizon,r&b,calm,2004,132.0,95.0,0.706,0.869,0.557,120.3,-4.86,False,True,1742650.0,6618.0
+TRK0089,Lunar Drift,Golden Static,Glass Nights,electronic,uplifting,2006,200.0,32.0,0.693,0.607,0.594,114.2,-6.82,True,False,450575.0,1622.0
+TRK0090,Crimson Tide,Golden Static,Golden Waves,pop,melancholic,2012,200.0,76.0,0.562,0.461,0.488,117.2,-12.13,False,False,486301.0,1193.0
+TRK0091,Paper Moon,Golden Static,Blue Paths,latin,energetic,2009,208.0,22.0,0.762,0.536,0.605,81.9,-9.92,False,False,82545.0,179.0
+TRK0092,Crimson Tide,Neon Meadow,Velvet Dreams,electronic,melancholic,2010,190.0,48.0,0.612,0.668,0.464,93.9,-6.09,False,False,459830.0,956.0
+TRK0093,Solar Dance,Luna Waves,Frozen Tides,folk,romantic,2019,195.0,25.0,0.532,0.559,0.384,114.3,-7.45,False,False,1061235.0,749.0
+TRK0094,Dancing With Shadows,Velvet Orbit,Paper Waves,hip-hop,energetic,2006,213.0,49.0,0.564,0.722,0.857,113.9,-14.24,False,False,124237.0,450.0
+TRK0095,Blue Horizon,Echo Field,Lunar Paths,rock,calm,2024,235.0,88.0,0.984,0.729,0.74,103.8,-4.39,True,False,935185.0,3146.0
+TRK0096,Lost in Motion,Golden Static,Midnight Garden,folk,energetic,2020,201.0,44.0,0.308,0.799,0.36,113.6,-7.16,False,False,595951.0,1250.0
+TRK0097,Velvet Sky,Paper Lanterns,Frozen Notes,dance,romantic,2004,197.0,10.0,0.71,0.9,0.639,119.5,-9.55,False,False,266164.0,393.0
+TRK0098,City of Echoes,Blue Meridian,Amber Paths,latin,dark,2008,219.0,33.0,0.318,0.819,0.364,140.2,-5.01,False,False,1383518.0,2352.0
+TRK0099,Waves of Sound,Violet Noise,Neon Fields,folk,uplifting,2004,129.0,79.0,0.601,0.452,0.271,115.5,-9.19,False,False,47931.0,45.0
+TRK0100,Gravity of You,Violet Noise,Velvet Paths,hip-hop,melancholic,2007,236.0,53.0,0.542,0.458,0.737,128.0,-9.22,True,False,791234.0,2394.0
+TRK0101,Crimson Tide,Violet Noise,Solar Dreams,latin,uplifting,2009,215.0,57.0,0.245,0.616,0.162,104.5,-6.6,True,False,3208707.0,7856.0
+TRK0102,Electric Bloom,Blue Meridian,Solar Paths,metal,calm,2003,217.0,44.0,0.69,0.544,0.715,132.3,-3.05,True,False,2633798.0,3475.0
+TRK0103,Crimson Tide,Solar Motif,Hidden Fields,hip-hop,dark,2000,258.0,30.0,0.552,0.414,0.467,127.4,-3.44,False,False,829673.0,2224.0
+TRK0104,Running Through Neon,Kira Moon,Silent Dreams,rock,romantic,2011,127.0,60.0,0.242,0.546,0.476,139.6,-6.6,True,False,387764.0,1523.0
+TRK0105,Lunar Drift,Golden Static,Lunar Circuit,latin,dark,2018,126.0,64.0,0.771,0.54,0.606,135.8,-6.34,False,False,268503.0,249.0
+TRK0106,Lunar Drift,Rhythm Theory,Silent Nights,electronic,dark,2008,227.0,90.0,0.878,0.502,0.642,132.7,-5.52,False,False,387233.0,815.0
+TRK0107,Lunar Drift,Echo Field,Electric Circuit,folk,romantic,2023,215.0,62.0,0.888,0.57,0.346,115.5,-10.64,False,False,982827.0,2191.0
+TRK0108,Waves of Sound,Rhythm Theory,Hidden Lights,rock,calm,2009,223.0,100.0,0.685,0.854,0.671,124.1,-5.89,False,False,222355.0,241.0
+TRK0109,Wildfire Heart,Velvet Orbit,Hidden Signal,electronic,romantic,2024,194.0,83.0,0.628,0.668,0.544,144.6,-9.34,True,False,,2935.0
+TRK0110,Silver Lining,River & Rust,Neon Circuit,electronic,dark,2006,245.0,8.0,0.859,1.0,0.256,101.7,-6.7,False,False,5646105.0,14798.0
+TRK0111,Lost in Motion,Golden Static,Wild Hours,electronic,uplifting,2014,257.0,40.0,0.923,0.662,0.484,102.3,-8.07,True,False,504805.0,530.0
+TRK0112,Lunar Drift,Silver Grove,Electric Circuit,metal,uplifting,2020,237.0,39.0,0.824,0.575,0.81,122.5,-6.25,False,True,123151.0,128.0
+TRK0113,Amber Nights,Blue Meridian,Silent Notes,latin,calm,2001,203.0,1.0,0.451,0.631,0.872,128.4,-7.2,True,True,123104.0,431.0
+TRK0114,Paper Moon,Aurora Keys,Crimson Notes,latin,romantic,2025,120.0,19.0,0.656,0.679,0.671,97.4,-15.18,False,False,1269612.0,2019.0
+TRK0115,Glass Houses,Crimson Harbor,Silent Horizon,metal,energetic,2009,250.0,77.0,0.699,0.713,0.27,,-7.05,False,False,505994.0,1369.0
+TRK0116,Hidden Frequencies,Violet Noise,Solar Garden,hip-hop,dark,2013,780.0,36.0,0.294,1.0,0.623,115.7,-5.89,False,False,1417654.0,3819.0
+TRK0117,After the Rain,Luna Waves,Bright Hours,dance,uplifting,2016,244.0,15.0,0.704,0.469,0.699,62.6,-6.39,False,False,300440.0,1033.0
+TRK0118,Gravity of You,Static Bloom,Echo Echoes,classical,energetic,2017,175.0,29.0,1.0,0.793,0.672,112.5,-7.76,False,True,1347398.0,4163.0
+TRK0119,Velvet Sky,The Velvet Echo,Northern Circuit,classical,romantic,2000,245.0,28.0,0.735,0.669,0.685,114.1,-3.39,True,False,454008.0,1563.0
+TRK0120,Midnight Signal,Kira Moon,Solar Voices,metal,uplifting,2023,254.0,18.0,0.885,0.331,0.596,114.0,-6.72,False,False,241408.0,649.0
+TRK0121,Paper Moon,Midnight Circuit,Neon Mirror,folk,uplifting,2016,285.0,11.0,0.653,0.776,0.505,153.4,-6.41,False,False,347633.0,721.0
+TRK0122,City of Echoes,Silver Grove,Midnight Waves,dance,melancholic,2026,176.0,77.0,0.607,0.871,0.392,87.6,-4.89,False,False,144819.0,272.0
+TRK0123,Waves of Sound,Neon Drift,Crimson Colors,classical,energetic,2012,205.0,83.0,0.689,0.467,0.121,97.4,-6.59,False,False,4820053.0,8804.0
+TRK0124,Wildfire Heart,Midnight Circuit,Electric Waves,r&b,uplifting,2016,249.0,50.0,0.473,0.628,0.591,60.0,-9.75,False,False,486008.0,955.0
+TRK0125,Solar Dance,Violet Noise,Frozen Lights,metal,uplifting,2011,218.0,62.0,0.447,0.302,0.559,106.0,-13.6,False,False,1097961.0,1046.0
+TRK0126,Amber Nights,Luna Waves,Frozen Voices,electronic,romantic,2024,165.0,92.0,0.848,0.391,0.637,108.1,-8.69,False,True,299373.0,594.0
+TRK0127,Paper Hearts,Echo Field,Digital Lights,electronic,uplifting,2022,234.0,85.0,,0.829,0.239,105.3,-5.6,False,False,169885.0,317.0
+TRK0128,Static Love,Aurora Keys,Wild Lights,r&b,energetic,2024,241.0,4.0,0.442,0.541,0.655,145.7,-8.38,True,True,417789.0,259.0
+TRK0129,Hidden Frequencies,Rhythm Theory,Echo Tides,pop,romantic,2013,219.0,96.0,0.794,0.419,0.951,139.5,-5.5,True,True,1814484.0,2655.0
+TRK0130,Waves of Sound,Aurora Keys,Wild Circuit,electronic,energetic,2021,225.0,7.0,0.604,0.674,0.536,119.9,-7.13,False,False,304734.0,954.0
+TRK0131,Amber Nights,Solar Motif,Velvet Lights,metal,uplifting,2009,203.0,3.0,0.681,0.531,0.507,108.7,-4.28,True,False,207402.0,523.0
+TRK0132,Amber Nights,Echo Field,Glass Nights,dance,dark,2012,282.0,41.0,0.703,0.541,0.585,143.7,-8.24,True,False,641145.0,2130.0
+TRK0133,Paper Hearts,Midnight Circuit,Amber Horizon,classical,uplifting,2020,174.0,75.0,0.799,0.77,0.947,117.5,-6.33,True,False,935583.0,2245.0
+TRK0134,Amber Nights,Aurora Keys,Amber Nights,indie,romantic,2002,189.0,9.0,0.635,0.409,0.305,97.5,-6.24,False,False,3292419.0,11488.0
+TRK0135,Lunar Drift,Neon Drift,Wild Stories,jazz,energetic,2019,45.0,30.0,0.874,0.458,0.563,75.1,-3.75,True,True,797411.0,2620.0
+TRK0136,Golden Hours,Crimson Harbor,Midnight Echoes,metal,energetic,2000,255.0,27.0,,0.659,0.352,107.0,-11.77,True,False,1097332.0,926.0
+TRK0137,Brighter Than Before,Luna Waves,Northern Garden,classical,melancholic,2015,148.0,40.0,0.732,0.814,0.405,136.9,-8.65,False,False,1192071.0,4672.0
+TRK0138,Running Through Neon,Static Bloom,Paper Season,pop,dark,2012,156.0,99.0,0.47,0.865,0.51,174.9,-5.38,False,False,152007.0,84.0
+TRK0139,Silent Machines,Blue Meridian,Northern Garden,classical,energetic,2012,123.0,34.0,1.0,0.504,0.803,119.5,-3.64,False,False,187275.0,485.0
+TRK0140,Paper Moon,Neon Meadow,Blue Mirror,indie,uplifting,2013,216.0,21.0,0.705,0.808,0.898,98.9,-6.9,False,False,164015.0,537.0
+TRK0141,Velvet Orbit,Crimson Harbor,Digital Paths,metal,calm,2013,165.0,13.0,0.748,0.481,0.614,88.4,-8.23,False,True,124821.0,207.0
+TRK0142,Echoes in Blue,Neon Meadow,Lunar Horizon,latin,melancholic,2010,198.0,20.0,0.331,0.977,0.441,131.8,-5.61,False,False,1296276.0,3364.0
+TRK0143,Lost in Motion,River & Rust,Hidden Stories,dance,calm,2012,245.0,14.0,0.472,0.415,1.0,73.9,-5.33,False,False,743449.0,1314.0
+TRK0144,Northern Lights,Silver Grove,Frozen Lights,r&b,melancholic,2015,186.0,58.0,0.843,0.882,0.43,131.8,-8.4,True,False,589745.0,420.0
+TRK0145,Velvet Orbit,Blue Meridian,Lunar Circuit,indie,melancholic,2020,225.0,43.0,0.672,0.505,0.4,138.4,-6.67,False,True,,17.0
+TRK0146,Solar Dance,Echo Field,Solar Mirror,jazz,energetic,2014,202.0,50.0,0.276,1.0,0.147,,-4.55,True,True,5183674.0,4313.0
+TRK0147,After the Rain,Silver Grove,Blue Dreams,hip-hop,romantic,2017,245.0,84.0,0.807,0.742,0.813,112.5,-2.77,True,False,202056.0,171.0
+TRK0148,Velvet Sky,Rhythm Theory,Amber Notes,dance,dark,2022,236.0,59.0,0.522,0.437,0.723,132.1,-5.64,False,True,5162823.0,13620.0
+TRK0149,Crimson Tide,Velvet Orbit,Glass Voices,latin,uplifting,2026,184.0,16.0,0.874,0.531,1.0,122.3,-7.39,True,True,109736.0,257.0
+TRK0150,After the Rain,Golden Static,Digital Fields,latin,calm,2002,207.0,38.0,0.604,0.778,0.228,98.5,-7.64,True,False,221097.0,463.0
+TRK0151,Solar Dance,Silver Grove,Paper Garden,electronic,uplifting,2019,262.0,32.0,0.657,0.83,0.826,164.3,-6.11,False,False,47900.0,140.0
+TRK0152,Lost in Motion,Crimson Harbor,Blue Waves,electronic,uplifting,2006,233.0,83.0,0.832,0.617,0.535,109.2,-7.79,False,False,804791.0,450.0
+TRK0153,Neon Meadow,Luna Waves,Velvet Horizon,latin,uplifting,2005,152.0,,0.458,0.638,0.689,137.4,-7.03,True,False,160913.0,233.0
+TRK0154,Lost in Motion,Golden Static,Hidden Lights,classical,melancholic,2021,245.0,14.0,0.441,0.774,0.174,60.0,-10.14,True,False,165993.0,535.0
+TRK0155,Paper Moon,Paper Lanterns,Lunar Garden,metal,uplifting,2001,166.0,74.0,0.585,0.655,0.828,149.9,-4.26,False,False,5970000.0,440.0
+TRK0156,Waves of Sound,Rhythm Theory,Echo Signal,jazz,romantic,2022,279.0,43.0,0.769,0.384,0.685,154.7,-10.35,False,False,1270715.0,2585.0
+TRK0157,Midnight Signal,Blue Meridian,Golden Fields,jazz,energetic,2020,261.0,10.0,0.38,0.476,0.512,118.7,-8.58,False,False,1181872.0,928.0
+TRK0158,Amber Nights,Violet Noise,Digital Nights,r&b,calm,2026,228.0,69.0,0.32,0.675,0.655,132.0,-7.26,False,False,3965876.0,13070.0
+TRK0159,Glass Houses,The Velvet Echo,Paper Fields,folk,dark,2018,222.0,22.0,0.768,0.861,0.359,132.0,-2.52,False,False,254161.0,914.0
+TRK0160,Lunar Drift,Static Bloom,Lunar Mirror,indie,energetic,2023,206.0,87.0,0.511,0.937,0.398,101.9,-8.56,False,False,687420.0,1339.0
+TRK0161,Velvet Orbit,Neon Drift,Echo Season,folk,melancholic,2003,246.0,84.0,0.549,0.778,0.423,131.7,-9.17,False,False,130840.0,177.0
+TRK0162,Waves of Sound,Solar Motif,Solar Season,hip-hop,dark,2024,198.0,37.0,0.286,0.685,0.131,97.8,-8.88,False,False,373793.0,244.0
+TRK0163,Northern Lights,Nova Pulse,Frozen Garden,indie,energetic,2004,226.0,56.0,0.498,0.772,0.701,102.8,-3.35,False,False,305367.0,784.0
+TRK0164,Northern Lights,Luna Waves,Blue Lights,latin,melancholic,2008,254.0,57.0,0.619,0.503,0.77,146.2,-14.53,True,False,900671.0,3319.0
+TRK0165,Northern Lights,Paper Lanterns,Blue Echoes,dance,calm,2003,190.0,66.0,0.787,0.601,0.373,142.4,-10.01,False,False,1654028.0,4751.0
+TRK0166,Crimson Tide,Crimson Harbor,Golden Tides,dance,romantic,2010,187.0,7.0,0.481,0.473,0.593,100.3,-1.0,False,False,1607472.0,2589.0
+TRK0167,Golden Hours,Rhythm Theory,Neon Hours,electronic,calm,2020,161.0,33.0,0.918,0.393,0.464,99.7,-6.02,True,False,213824.0,588.0
+TRK0168,Electric Bloom,River & Rust,Paper Notes,latin,uplifting,2007,167.0,18.0,,0.693,0.589,101.9,-10.26,False,False,1620612.0,5530.0
+TRK0169,Silent Machines,Neon Meadow,Bright Echoes,dance,energetic,2022,133.0,70.0,0.497,0.665,0.388,136.3,-7.6,False,False,514786.0,1115.0
+TRK0170,Running Through Neon,Kira Moon,Hidden Paths,dance,uplifting,2016,248.0,7.0,0.897,0.761,0.334,93.0,-7.33,False,False,378111.0,1274.0
+TRK0171,Midnight Signal,Velvet Orbit,Wild Hours,pop,dark,2016,296.0,52.0,0.658,0.734,0.741,126.9,-5.38,False,False,247864.0,464.0
+TRK0172,Paper Hearts,Violet Noise,Wild Lights,metal,uplifting,2025,279.0,73.0,0.521,0.676,0.507,136.7,-2.9,False,True,291872.0,502.0
+TRK0173,Lunar Drift,Violet Noise,Paper Mirror,dance,uplifting,2011,142.0,95.0,0.592,0.736,0.945,115.8,-6.53,False,False,3673095.0,9331.0
+TRK0174,Silver Lining,The Velvet Echo,Silent Hours,folk,calm,2009,248.0,29.0,0.864,0.622,0.53,143.3,-8.85,False,False,757783.0,1611.0
+TRK0175,City of Echoes,Violet Noise,Neon Paths,hip-hop,uplifting,2026,279.0,1.0,0.884,0.708,0.326,110.4,-5.53,True,False,654792.0,2567.0
+TRK0176,Paper Moon,Solar Motif,Lunar Voices,folk,romantic,2015,194.0,73.0,0.473,0.492,0.778,112.7,-9.25,False,False,404954.0,934.0
+TRK0177,Silver Lining,Paper Lanterns,Lunar Circuit,rock,uplifting,2016,220.0,1.0,0.612,0.7,0.652,93.6,-10.08,False,True,7965071.0,14720.0
+TRK0178,Gravity of You,The Velvet Echo,Silent Stories,jazz,uplifting,2008,125.0,7.0,0.636,0.757,0.673,143.4,-11.9,True,False,2270502.0,4274.0
+TRK0179,Neon Meadow,Rhythm Theory,Crimson Colors,r&b,romantic,2005,227.0,100.0,0.442,0.503,0.77,98.8,-11.41,False,False,244466.0,591.0
+TRK0180,Glass Houses,Neon Meadow,Neon Echoes,jazz,melancholic,2004,167.0,87.0,0.61,0.64,0.383,126.7,-9.74,False,False,399921.0,697.0
+TRK0181,Rust & Rain,Solar Motif,Wild Colors,metal,energetic,2006,224.0,71.0,0.621,0.512,0.493,116.2,-10.44,False,True,426911.0,1294.0
+TRK0182,Gravity of You,Kira Moon,Hidden Waves,hip-hop,energetic,2005,145.0,84.0,0.825,0.53,0.484,91.7,-6.72,False,False,634415.0,1162.0
+TRK0183,Wildfire Heart,Velvet Orbit,Glass Waves,r&b,melancholic,2020,239.0,8.0,0.837,0.416,0.249,102.8,-10.5,False,False,249859.0,461.0
+TRK0184,City of Echoes,Velvet Orbit,Velvet Hours,r&b,dark,2001,261.0,9.0,0.561,0.87,0.465,152.6,-15.36,False,False,875629.0,2329.0
+TRK0185,Wildfire Heart,Neon Drift,Velvet Tides,r&b,romantic,2016,180.0,31.0,0.581,0.832,0.801,123.0,-10.11,False,False,2669220.0,1903.0
+TRK0186,Paper Moon,Golden Static,Lunar Echoes,electronic,melancholic,2025,164.0,3.0,0.74,0.732,0.57,92.8,-8.68,False,True,127390.0,356.0
+TRK0187,Gravity of You,Midnight Circuit,Golden Stories,electronic,calm,2020,118.0,89.0,0.515,1.0,0.237,125.6,-9.01,False,True,156223.0,354.0
+TRK0188,Dancing With Shadows,Paper Lanterns,Echo Stories,electronic,romantic,2010,203.0,6.0,0.726,0.594,0.193,114.3,-3.7,False,False,317593.0,662.0
+TRK0189,Velvet Sky,Midnight Circuit,Echo Colors,jazz,romantic,2001,189.0,55.0,0.604,1.0,0.87,200.0,-9.03,True,False,334210.0,1008.0
+TRK0190,Golden Hours,Blue Meridian,Neon Horizon,r&b,uplifting,2022,145.0,86.0,0.446,0.587,0.501,125.1,-5.3,False,False,4868578.0,15355.0
+TRK0191,City of Echoes,Velvet Orbit,Velvet Hours,indie,dark,2000,235.0,74.0,0.448,0.678,0.384,108.5,-7.55,False,False,1626401.0,5630.0
+TRK0192,Brighter Than Before,Blue Meridian,Crimson Nights,indie,romantic,2018,195.0,24.0,0.88,0.554,0.462,153.5,-7.61,True,False,1526907.0,2766.0
+TRK0193,Brighter Than Before,Neon Meadow,Silent Notes,electronic,uplifting,2018,167.0,48.0,0.592,0.701,0.21,72.0,-9.59,False,False,404011.0,664.0
+TRK0194,Silent Machines,Neon Meadow,Northern Tides,hip-hop,melancholic,2005,190.0,55.0,0.915,0.789,0.819,120.4,-7.65,False,False,394374.0,1183.0
+TRK0195,Rust & Rain,The Velvet Echo,Blue Garden,r&b,uplifting,2019,263.0,77.0,0.528,0.608,0.437,167.9,-9.41,False,False,109439.0,278.0
+TRK0196,Paper Hearts,Static Bloom,Wild Notes,folk,melancholic,2004,242.0,43.0,0.672,0.968,0.807,115.1,-7.07,False,False,1276860.0,3462.0
+TRK0197,Silent Machines,Solar Motif,Northern Motion,electronic,energetic,2006,209.0,29.0,1.0,0.675,0.531,74.7,-8.09,False,False,927418.0,2267.0
+TRK0198,Midnight Signal,Paper Lanterns,Bright Circuit,latin,melancholic,2021,243.0,80.0,0.43,0.681,0.82,108.1,-9.86,False,False,2223509.0,7125.0
+TRK0199,Silent Machines,The Velvet Echo,Frozen Tides,classical,energetic,2026,163.0,89.0,0.278,0.457,0.574,154.4,-5.02,False,False,428518.0,499.0
+TRK0200,Rust & Rain,The Velvet Echo,Wild Voices,hip-hop,energetic,2007,216.0,49.0,0.852,0.71,0.699,,-6.43,False,False,462334.0,1130.0
+TRK0201,Silent Machines,Rhythm Theory,Digital Mirror,indie,uplifting,2024,222.0,3.0,0.471,0.605,0.671,97.0,-8.62,False,False,651511.0,686.0
+TRK0202,Neon Meadow,Violet Noise,Solar Garden,pop,dark,2024,194.0,51.0,0.616,0.514,0.651,100.9,-7.14,False,True,1441345.0,2775.0
+TRK0203,Wildfire Heart,Neon Drift,Bright Notes,pop,calm,2020,235.0,89.0,0.515,0.482,0.593,104.0,-7.71,False,False,107233.0,303.0
+TRK0204,City of Echoes,Neon Drift,Amber Garden,indie,uplifting,2003,180.0,99.0,0.668,1.0,0.471,127.0,-9.67,False,False,1214280.0,2703.0
+TRK0205,Paper Moon,Kira Moon,Glass Colors,jazz,energetic,2008,238.0,41.0,0.449,0.58,0.922,151.5,-7.32,True,False,528319.0,966.0
+TRK0206,Velvet Sky,Paper Lanterns,Hidden Nights,folk,calm,2018,240.0,16.0,0.588,0.353,0.33,144.3,-9.05,False,True,168636.0,607.0
+TRK0207,Static Love,Nova Pulse,Blue Voices,rock,dark,2026,90.0,58.0,0.701,0.497,0.521,129.4,-9.86,False,False,54553.0,175.0
+TRK0208,Velvet Orbit,Paper Lanterns,Northern Colors,latin,calm,2021,269.0,84.0,0.439,0.62,0.523,84.7,-11.56,False,False,465040.0,1089.0
+TRK0209,Velvet Sky,Silver Grove,Crimson Signal,hip-hop,dark,2011,90.0,95.0,0.494,0.734,0.605,84.8,-8.4,False,False,2656405.0,10161.0
+TRK0210,Lunar Drift,Silver Grove,Bright Signal,rock,uplifting,2006,187.0,6.0,0.557,0.735,0.43,131.3,-6.08,False,False,3409762.0,6769.0
+TRK0211,Velvet Sky,Crimson Harbor,Wild Dreams,metal,energetic,2025,261.0,30.0,0.363,0.759,0.586,84.4,-9.24,False,False,798838.0,2603.0
+TRK0212,Silver Lining,Rhythm Theory,Amber Motion,folk,energetic,2007,201.0,48.0,0.544,0.507,0.485,112.4,-1.2,True,False,4677181.0,5088.0
+TRK0213,Lunar Drift,Solar Motif,Solar Nights,r&b,uplifting,2009,149.0,10.0,0.641,0.695,0.188,125.6,-5.29,False,False,515434.0,773.0
+TRK0214,Paper Moon,Blue Meridian,Digital Paths,rock,romantic,2026,166.0,89.0,0.548,0.464,0.522,89.6,-4.24,False,False,1542066.0,2596.0
+TRK0215,Static Love,Neon Meadow,Midnight Season,rock,romantic,2015,261.0,12.0,0.571,0.512,0.289,92.4,-5.51,False,False,328945.0,286.0
+TRK0216,Lost in Motion,Blue Meridian,Golden Nights,indie,melancholic,2007,129.0,67.0,0.616,0.456,0.156,115.6,-2.87,False,False,306797.0,692.0
+TRK0217,Paper Hearts,Rhythm Theory,Blue Season,jazz,melancholic,2000,266.0,,0.502,0.404,0.549,130.6,-9.47,False,False,256463.0,301.0
+TRK0218,Paper Hearts,Silver Grove,Northern Tides,dance,dark,2011,213.0,69.0,0.744,0.832,0.622,144.5,-13.9,False,False,56017.0,152.0
+TRK0219,Paper Moon,Luna Waves,Frozen Stories,electronic,romantic,2026,161.0,77.0,0.878,0.761,0.631,133.2,-8.62,False,False,2226188.0,2594.0
+TRK0220,Neon Meadow,Paper Lanterns,Velvet Echoes,hip-hop,energetic,2011,189.0,27.0,0.536,0.816,0.639,119.8,-6.1,False,True,266787.0,249.0
+TRK0221,Midnight Signal,Kira Moon,Wild Horizon,dance,romantic,2018,169.0,83.0,0.707,0.637,0.114,99.3,-7.12,False,False,223780.0,871.0
+TRK0222,Paper Moon,Neon Meadow,Echo Paths,rock,dark,2006,254.0,42.0,0.577,0.778,0.234,91.2,-6.81,False,False,147566.0,414.0
+TRK0223,Silver Lining,Golden Static,Bright Notes,pop,energetic,2020,248.0,7.0,0.686,0.295,0.934,105.2,-4.2,False,False,431578.0,1630.0
+TRK0224,Echoes in Blue,Kira Moon,Glass Paths,jazz,melancholic,2020,138.0,37.0,0.902,0.794,0.3,128.2,-6.54,False,False,3759669.0,8326.0
+TRK0225,Silver Lining,Blue Meridian,Velvet Echoes,indie,dark,2016,197.0,35.0,0.712,0.664,0.648,126.4,-5.5,False,False,5406739.0,3335.0
+TRK0226,Golden Hours,Kira Moon,Bright Hours,r&b,romantic,2020,176.0,53.0,0.301,0.749,0.376,65.5,-9.85,True,False,86946.0,218.0
+TRK0227,Crimson Tide,Solar Motif,Golden Colors,latin,energetic,2015,273.0,27.0,0.702,0.702,0.537,98.4,-10.24,False,False,365897.0,898.0
+TRK0228,Hidden Frequencies,The Velvet Echo,Bright Lights,dance,energetic,2010,154.0,47.0,0.842,0.442,0.387,148.1,-3.46,False,False,173201.0,96.0
+TRK0229,Amber Nights,Silver Grove,Silent Stories,electronic,romantic,2019,287.0,43.0,0.58,0.345,0.638,120.0,-7.25,False,False,1602654.0,5632.0
+TRK0230,Electric Bloom,Crimson Harbor,Crimson Circuit,dance,melancholic,2022,214.0,33.0,0.799,0.495,0.549,82.6,-9.06,False,False,740627.0,1977.0
+TRK0231,Paper Moon,Solar Motif,Frozen Hours,r&b,uplifting,2022,163.0,70.0,0.496,0.737,0.426,176.9,-9.05,True,False,13413850.0,833.0
+TRK0232,Solar Dance,Midnight Circuit,Northern Colors,pop,romantic,2005,185.0,31.0,0.353,0.761,0.299,117.3,-9.12,False,False,585271.0,1304.0
+TRK0233,Running Through Neon,Neon Meadow,Bright Notes,dance,uplifting,2018,179.0,77.0,0.645,0.37,0.576,127.6,-9.27,False,False,319604.0,852.0
+TRK0234,Static Love,Blue Meridian,Northern Nights,rock,calm,2000,158.0,26.0,0.304,0.444,0.265,128.0,-10.71,False,False,3190444.0,4470.0
+TRK0235,Wildfire Heart,Luna Waves,Wild Nights,r&b,melancholic,2015,219.0,87.0,0.577,0.493,0.61,108.8,-11.25,False,True,986240.0,3854.0
+TRK0236,Silver Lining,Crimson Harbor,Lunar Hours,folk,energetic,2015,160.0,37.0,0.852,0.562,1.0,99.8,-7.99,False,False,1128958.0,2148.0
+TRK0237,Waves of Sound,Solar Motif,Neon Echoes,hip-hop,romantic,2009,117.0,5.0,0.276,0.371,0.804,171.0,-8.98,False,False,28750.0,31.0
+TRK0238,Northern Lights,Echo Field,Golden Horizon,electronic,calm,2026,198.0,15.0,0.39,0.36,0.671,143.1,-4.73,False,True,502089.0,349.0
+TRK0239,Golden Hours,Solar Motif,Crimson Waves,jazz,melancholic,2023,134.0,81.0,0.434,0.474,0.502,138.5,-6.77,False,False,5344251.0,14572.0
+TRK0240,Brighter Than Before,River & Rust,Neon Signal,latin,melancholic,2001,181.0,88.0,0.609,0.646,0.113,132.4,-6.84,False,False,2323864.0,9160.0
+TRK0241,Gravity of You,Golden Static,Blue Stories,hip-hop,calm,2005,174.0,22.0,0.554,0.406,0.242,92.9,-9.36,False,False,70842.0,258.0
+TRK0242,Hidden Frequencies,Blue Meridian,Amber Paths,r&b,energetic,2005,176.0,61.0,0.872,0.608,0.789,149.9,-7.8,False,False,382786.0,1132.0
+TRK0243,Paper Hearts,Violet Noise,Bright Motion,jazz,romantic,2024,305.0,58.0,0.792,0.831,0.354,96.9,-6.6,True,False,144109.0,572.0
+TRK0244,Waves of Sound,Static Bloom,Solar Waves,rock,uplifting,2014,218.0,14.0,0.709,0.383,0.373,125.1,-5.71,False,False,3549125.0,10753.0
+TRK0245,Brighter Than Before,Blue Meridian,Digital Signal,metal,calm,2019,226.0,46.0,0.646,0.591,0.485,77.0,-7.73,False,False,706944.0,1193.0
+TRK0246,Paper Hearts,Aurora Keys,Bright Voices,folk,melancholic,2021,135.0,70.0,0.691,0.825,0.297,67.0,-4.8,False,False,232216.0,605.0
+TRK0247,Static Love,Rhythm Theory,Digital Voices,classical,calm,2020,186.0,97.0,0.465,0.551,0.262,126.0,-7.48,True,False,561055.0,437.0
+TRK0248,Northern Lights,Echo Field,Solar Tides,hip-hop,dark,2002,225.0,85.0,0.774,0.521,0.509,97.8,-5.52,False,False,30696.0,39.0
+TRK0249,Lunar Drift,Echo Field,Lunar Fields,rock,melancholic,2003,169.0,10.0,0.42,0.851,0.333,68.3,-8.72,False,False,163823.0,321.0
+TRK0250,After the Rain,Neon Drift,Bright Paths,jazz,uplifting,2010,256.0,24.0,0.77,0.572,0.364,131.5,-12.03,True,False,562467.0,679.0
+TRK0251,Electric Bloom,Velvet Orbit,Electric Colors,classical,calm,2009,161.0,44.0,0.834,0.84,0.356,171.0,-6.83,True,False,1369893.0,5257.0
+TRK0252,Wildfire Heart,Kira Moon,Velvet Nights,classical,energetic,2020,202.0,16.0,0.658,0.712,0.63,152.7,-5.69,True,False,63867.0,254.0
+TRK0253,Electric Bloom,The Velvet Echo,Midnight Season,hip-hop,romantic,2004,189.0,58.0,0.588,0.565,0.471,111.6,-6.06,False,False,355304.0,639.0
+TRK0254,Golden Hours,Neon Meadow,Amber Tides,classical,romantic,2010,222.0,1.0,0.692,0.721,0.482,118.2,-6.44,False,False,1640734.0,4893.0
+TRK0255,Waves of Sound,Paper Lanterns,Wild Season,electronic,uplifting,2006,186.0,12.0,0.105,0.691,0.645,140.2,-8.37,False,False,109470.0,211.0
+TRK0256,Gravity of You,Midnight Circuit,Midnight Dreams,metal,uplifting,2005,203.0,5.0,0.674,0.824,0.49,146.1,-9.52,False,False,695302.0,687.0
+TRK0257,City of Echoes,Solar Motif,Electric Dreams,folk,uplifting,2004,204.0,30.0,0.6,0.526,0.462,109.4,-6.12,False,False,581038.0,976.0
+TRK0258,Midnight Signal,Aurora Keys,Echo Season,r&b,romantic,2005,182.0,77.0,0.611,0.638,0.619,118.9,-6.43,False,False,3561949.0,4690.0
+TRK0259,Electric Bloom,Kira Moon,Blue Lights,pop,melancholic,2015,237.0,18.0,0.747,0.618,0.66,125.5,-8.9,False,False,419513.0,691.0
+TRK0260,Hidden Frequencies,Solar Motif,Frozen Lights,dance,melancholic,2011,226.0,99.0,0.607,0.764,0.489,131.8,-4.73,True,False,447414.0,560.0
+TRK0261,Lunar Drift,Neon Drift,Crimson Tides,pop,energetic,2011,211.0,27.0,0.415,0.435,0.537,114.7,-9.71,False,False,1383955.0,1236.0
+TRK0262,Electric Bloom,Paper Lanterns,Hidden Stories,dance,melancholic,2012,196.0,5.0,0.595,0.823,0.356,115.0,-8.96,False,True,125620.0,158.0
+TRK0263,Lost in Motion,Neon Meadow,Velvet Waves,pop,melancholic,2020,251.0,34.0,0.632,0.719,0.339,152.5,-3.41,False,False,423805.0,1555.0
+TRK0264,Neon Meadow,Neon Meadow,Frozen Season,classical,energetic,2023,204.0,75.0,0.641,0.38,0.682,148.2,-5.33,False,False,327323.0,261.0
+TRK0265,Velvet Orbit,Aurora Keys,Electric Lights,rock,calm,2014,201.0,11.0,0.649,0.86,0.613,129.9,-8.4,False,False,463795.0,759.0
+TRK0266,Hidden Frequencies,Blue Meridian,Neon Colors,rock,romantic,2017,220.0,8.0,0.807,,0.616,161.0,-6.78,False,False,1374014.0,3228.0
+TRK0267,Paper Moon,Violet Noise,Midnight Echoes,metal,melancholic,2019,291.0,85.0,0.425,0.82,0.579,108.3,-7.11,False,False,994085.0,1730.0
+TRK0268,Silent Machines,Silver Grove,Paper Motion,metal,uplifting,2018,155.0,60.0,0.652,0.901,0.53,158.6,-14.36,True,False,237150.0,548.0
+TRK0269,Brighter Than Before,Kira Moon,Bright Horizon,rock,melancholic,2003,250.0,35.0,0.852,0.646,0.666,131.6,-9.77,False,False,628046.0,409.0
+TRK0270,Hidden Frequencies,Aurora Keys,Neon Garden,dance,uplifting,2026,130.0,76.0,0.308,0.314,0.716,199.8,-7.63,False,False,2784241.0,7712.0
+TRK0271,Lost in Motion,Crimson Harbor,Paper Dreams,electronic,romantic,2004,225.0,85.0,0.652,0.28,0.711,88.2,-8.39,False,False,216533.0,535.0
+TRK0272,Running Through Neon,Velvet Orbit,Golden Tides,electronic,energetic,2011,286.0,36.0,0.515,0.678,0.499,100.8,-6.88,True,False,633923.0,1828.0
+TRK0273,Gravity of You,Nova Pulse,Hidden Tides,electronic,calm,2017,237.0,57.0,0.553,0.518,0.811,128.5,-4.68,False,False,436928.0,1086.0
+TRK0274,Rust & Rain,Solar Motif,Glass Tides,jazz,dark,2010,223.0,2.0,0.457,0.456,0.568,127.9,-8.3,False,False,504183.0,1025.0
+TRK0275,Northern Lights,Golden Static,Amber Hours,hip-hop,romantic,2006,190.0,31.0,0.589,0.618,0.653,166.8,-10.14,False,True,89884.0,155.0
+TRK0276,Wildfire Heart,Velvet Orbit,Northern Circuit,jazz,calm,2024,216.0,60.0,0.951,0.747,0.579,101.3,-6.69,False,False,2550600.0,3297.0
+TRK0277,Wildfire Heart,Midnight Circuit,Glass Dreams,hip-hop,romantic,2001,204.0,20.0,0.392,0.354,0.572,140.6,-8.32,False,False,230548.0,519.0
+TRK0278,Lunar Drift,Kira Moon,Amber Garden,pop,uplifting,2006,180.0,100.0,0.409,0.545,0.365,147.1,-7.89,False,False,1670576.0,988.0
+TRK0279,After the Rain,Static Bloom,Neon Dreams,indie,melancholic,2026,202.0,98.0,0.386,,0.667,135.6,-8.23,False,True,272798.0,450.0
+TRK0280,Paper Hearts,River & Rust,Digital Notes,metal,energetic,2019,224.0,26.0,0.931,0.426,1.0,94.0,-1.9,False,False,271562.0,780.0
+TRK0281,Lost in Motion,River & Rust,Northern Waves,folk,calm,2002,180.0,40.0,0.537,0.795,0.441,153.2,-13.1,False,True,2052226.0,1807.0
+TRK0282,Wildfire Heart,Violet Noise,Northern Dreams,indie,uplifting,2020,179.0,19.0,0.615,0.538,0.535,148.7,-8.47,False,False,1612462.0,1161.0
+TRK0283,City of Echoes,Kira Moon,Paper Waves,electronic,dark,2026,154.0,51.0,0.547,0.734,0.426,133.0,-7.51,False,False,679785.0,1892.0
+TRK0284,Wildfire Heart,Kira Moon,Frozen Voices,folk,uplifting,2002,233.0,13.0,,0.838,0.418,123.1,-9.45,False,False,1248266.0,2362.0
+TRK0285,Paper Moon,Silver Grove,Paper Paths,metal,uplifting,2011,240.0,40.0,0.578,0.771,0.844,123.7,-5.25,False,False,393404.0,1301.0
+TRK0286,Rust & Rain,Paper Lanterns,Neon Signal,folk,energetic,2012,225.0,56.0,1.0,0.803,0.379,116.0,-5.47,False,False,535414.0,2024.0
+TRK0287,Gravity of You,Nova Pulse,Hidden Garden,latin,calm,2003,258.0,62.0,0.871,0.411,0.42,134.0,-7.62,False,False,260984.0,1005.0
+TRK0288,Hidden Frequencies,Crimson Harbor,Electric Horizon,folk,energetic,2005,219.0,60.0,0.466,0.842,0.187,118.8,-8.18,True,True,1460766.0,2906.0
+TRK0289,Amber Nights,Rhythm Theory,Golden Motion,dance,energetic,2004,233.0,23.0,0.737,0.468,0.361,96.8,-7.78,True,False,252015.0,359.0
+TRK0290,Wildfire Heart,Nova Pulse,Wild Hours,indie,uplifting,2005,229.0,80.0,0.47,,0.161,91.8,-7.76,False,False,2768101.0,7281.0
+TRK0291,Crimson Tide,The Velvet Echo,Electric Lights,indie,uplifting,2010,211.0,70.0,0.3,0.679,0.653,99.2,-7.7,False,False,381773.0,1030.0
+TRK0292,Lost in Motion,Silver Grove,Digital Nights,electronic,energetic,2012,191.0,76.0,0.804,0.722,1.0,123.6,-7.97,False,False,552694.0,1480.0
+TRK0293,Rust & Rain,Solar Motif,Velvet Dreams,hip-hop,dark,2006,315.0,47.0,0.829,0.694,0.443,117.3,-6.87,False,False,1244944.0,2025.0
+TRK0294,Golden Hours,Golden Static,Neon Mirror,metal,romantic,2007,195.0,90.0,0.808,0.47,0.17,123.4,-5.62,False,False,554738.0,401.0
+TRK0295,Amber Nights,Midnight Circuit,Bright Motion,metal,energetic,2005,185.0,39.0,0.535,0.374,0.709,130.5,-10.58,False,False,389376.0,481.0
+TRK0296,Glass Houses,Static Bloom,Blue Signal,folk,uplifting,2021,235.0,81.0,0.59,0.796,0.367,102.3,-10.13,False,False,522810.0,544.0
+TRK0297,Solar Dance,Velvet Orbit,Crimson Voices,hip-hop,uplifting,2005,226.0,21.0,0.755,0.665,0.793,154.6,-11.87,True,False,1444394.0,1349.0
+TRK0298,Paper Moon,Silver Grove,Glass Garden,jazz,romantic,2024,152.0,25.0,0.69,0.848,0.461,111.3,-5.33,False,False,260631.0,975.0
+TRK0299,Lost in Motion,Echo Field,Blue Motion,hip-hop,dark,2014,266.0,53.0,0.549,0.622,0.387,107.2,-6.87,True,True,470306.0,258.0
+TRK0300,Running Through Neon,Midnight Circuit,Neon Echoes,latin,melancholic,2021,211.0,56.0,0.329,0.363,0.483,130.1,-6.24,False,False,546514.0,1424.0
+TRK0301,Silent Machines,Nova Pulse,Amber Horizon,electronic,dark,2017,165.0,75.0,0.64,0.814,0.679,72.1,-11.07,False,False,1398686.0,5338.0
+TRK0302,Crimson Tide,Echo Field,Velvet Motion,rock,melancholic,2007,268.0,30.0,0.814,0.56,0.472,98.2,-3.04,False,False,484160.0,852.0
+TRK0303,Running Through Neon,Rhythm Theory,Glass Motion,classical,uplifting,2016,243.0,88.0,0.404,0.695,0.416,142.5,-9.02,False,False,3949616.0,9261.0
+TRK0304,Blue Horizon,Neon Meadow,Digital Mirror,latin,energetic,2007,158.0,33.0,0.735,0.507,0.478,74.6,-7.08,False,False,454888.0,1335.0
+TRK0305,Amber Nights,Solar Motif,Wild Circuit,latin,calm,2003,295.0,54.0,0.68,0.942,0.253,145.9,-5.36,False,False,416045.0,670.0
+TRK0306,Gravity of You,Blue Meridian,Glass Waves,rock,uplifting,2006,245.0,94.0,0.755,0.463,0.603,155.8,-9.97,False,False,447694.0,972.0
+TRK0307,Golden Hours,Rhythm Theory,Crimson Waves,electronic,calm,2007,215.0,54.0,0.777,0.566,0.145,108.8,-8.87,False,False,126969.0,427.0
+TRK0308,Amber Nights,Kira Moon,Electric Motion,rock,calm,2003,287.0,69.0,0.495,0.65,0.427,125.3,-7.05,False,False,172750.0,537.0
+TRK0309,Golden Hours,Aurora Keys,Velvet Horizon,electronic,dark,2000,222.0,91.0,0.329,0.422,0.679,146.0,-1.0,False,False,301422.0,1004.0
+TRK0310,Midnight Signal,Velvet Orbit,Digital Voices,classical,calm,2025,214.0,98.0,0.524,0.693,0.584,106.3,-6.75,False,False,1884952.0,7456.0
+TRK0311,Waves of Sound,Nova Pulse,Blue Signal,electronic,romantic,2013,185.0,50.0,0.78,0.936,0.644,139.7,-3.48,False,False,521029.0,936.0
+TRK0312,City of Echoes,River & Rust,Lunar Notes,pop,calm,2010,241.0,42.0,0.522,0.537,0.506,101.2,-4.49,False,True,317074.0,988.0
+TRK0313,Midnight Signal,Crimson Harbor,Amber Notes,classical,calm,2025,236.0,20.0,0.495,0.705,0.766,106.1,-6.58,True,False,2082726.0,5435.0
+TRK0314,Lost in Motion,Static Bloom,Digital Motion,pop,uplifting,2006,216.0,54.0,0.292,0.108,0.714,98.0,-9.97,False,False,2976608.0,8433.0
+TRK0315,Velvet Sky,Blue Meridian,Hidden Nights,hip-hop,calm,2010,179.0,92.0,0.935,0.623,0.614,126.6,-4.85,False,False,2149876.0,6642.0
+TRK0316,Waves of Sound,Golden Static,Crimson Circuit,pop,energetic,2022,221.0,49.0,0.769,0.571,0.715,146.9,-11.25,False,True,211420.0,660.0
+TRK0317,Silver Lining,Nova Pulse,Northern Signal,rock,dark,2017,212.0,35.0,0.759,0.474,0.678,113.4,-3.5,False,False,313397.0,1128.0
+TRK0318,Silver Lining,Kira Moon,Echo Mirror,jazz,uplifting,2010,155.0,11.0,0.794,0.835,0.428,86.2,-7.0,False,False,3973308.0,6845.0
+TRK0319,Rust & Rain,Crimson Harbor,Velvet Circuit,latin,energetic,2006,149.0,39.0,0.724,0.568,0.238,90.9,-14.13,False,False,704507.0,1964.0
+TRK0320,Lunar Drift,Velvet Orbit,Paper Mirror,folk,dark,2000,240.0,24.0,0.576,0.596,0.608,127.9,-8.35,False,False,402564.0,596.0
+TRK0321,Golden Hours,Nova Pulse,Golden Dreams,rock,romantic,2002,98.0,98.0,0.591,0.558,0.635,164.1,-5.87,False,True,1190856.0,3074.0
+TRK0322,Midnight Signal,Crimson Harbor,Crimson Hours,pop,dark,2004,224.0,53.0,0.543,0.266,0.749,127.8,-8.09,False,False,1636432.0,5121.0
+TRK0323,Brighter Than Before,Kira Moon,Blue Dreams,indie,energetic,2021,193.0,14.0,1.0,0.415,0.323,108.3,-5.71,False,True,288199.0,942.0
+TRK0324,Neon Meadow,Crimson Harbor,Digital Nights,r&b,uplifting,2017,274.0,7.0,0.72,0.813,0.33,137.2,-9.63,False,False,687890.0,1355.0
+TRK0325,Velvet Orbit,Violet Noise,Digital Hours,metal,romantic,2011,193.0,86.0,0.537,0.229,0.617,,-10.76,False,False,1497363.0,3415.0
+TRK0326,Echoes in Blue,The Velvet Echo,Silent Colors,folk,uplifting,2021,245.0,94.0,0.704,0.484,0.505,108.5,-7.68,True,True,150796.0,252.0
+TRK0327,Velvet Sky,Crimson Harbor,Glass Circuit,indie,melancholic,2004,197.0,77.0,0.438,0.554,0.124,94.0,-7.42,False,False,547753.0,598.0
+TRK0328,After the Rain,River & Rust,Midnight Voices,hip-hop,uplifting,2005,220.0,13.0,0.891,0.961,0.599,153.2,-8.37,False,True,158605.0,224.0
+TRK0329,Gravity of You,River & Rust,Glass Season,pop,romantic,2010,248.0,10.0,0.501,0.776,0.131,60.0,-4.43,False,False,183150.0,676.0
+TRK0330,Amber Nights,Nova Pulse,Lunar Voices,rock,energetic,2024,194.0,20.0,0.71,0.524,0.321,137.9,-9.63,True,False,290858.0,460.0
+TRK0331,Amber Nights,Luna Waves,Velvet Tides,pop,uplifting,2016,260.0,76.0,0.812,0.878,0.804,106.4,-6.72,False,False,913311.0,3573.0
+TRK0332,Dancing With Shadows,Luna Waves,Northern Voices,latin,dark,2022,,77.0,0.689,0.489,0.903,107.7,-7.33,False,False,379183.0,510.0
+TRK0333,Golden Hours,Silver Grove,Velvet Lights,electronic,calm,2006,228.0,84.0,0.637,0.822,0.265,160.3,-11.39,False,False,264803.0,803.0
+TRK0334,Crimson Tide,Kira Moon,Frozen Horizon,folk,romantic,2022,257.0,10.0,0.622,0.372,0.451,100.1,-10.8,True,False,571895.0,1435.0
+TRK0335,Paper Moon,River & Rust,Blue Stories,classical,melancholic,2001,245.0,16.0,0.61,0.834,0.529,101.0,-7.47,False,False,153023.0,450.0
+TRK0336,Crimson Tide,Blue Meridian,Bright Circuit,classical,romantic,2006,301.0,91.0,0.516,0.553,0.894,114.7,-2.55,False,False,866038.0,2385.0
+TRK0337,Rust & Rain,Golden Static,Wild Colors,jazz,uplifting,2014,181.0,93.0,0.539,0.435,0.416,128.3,-6.05,False,False,1875762.0,5578.0
+TRK0338,Golden Hours,Neon Drift,Crimson Dreams,folk,uplifting,2001,153.0,73.0,0.886,,0.42,107.0,-11.81,False,True,495279.0,1817.0
+TRK0339,Echoes in Blue,Nova Pulse,Amber Signal,pop,calm,2023,170.0,11.0,0.6,0.683,0.845,78.7,-15.28,False,False,21619550.0,1069.0
+TRK0340,Rust & Rain,Neon Meadow,Velvet Lights,rock,uplifting,2023,245.0,7.0,0.479,0.536,0.441,96.4,-5.67,False,False,814870.0,601.0
+TRK0341,Waves of Sound,Static Bloom,Blue Stories,jazz,melancholic,2014,237.0,6.0,0.527,0.735,0.672,150.0,-7.74,False,False,58028.0,84.0
+TRK0342,Lost in Motion,Crimson Harbor,Golden Horizon,indie,dark,2008,220.0,70.0,0.818,0.519,0.21,119.9,-4.65,False,False,975299.0,2905.0
+TRK0343,Brighter Than Before,Neon Meadow,Golden Fields,classical,dark,2002,164.0,85.0,0.742,0.748,0.484,129.3,-9.7,True,False,16388237.0,36534.0
+TRK0344,Glass Houses,Nova Pulse,Echo Fields,metal,melancholic,2016,250.0,64.0,0.721,0.714,0.171,111.5,-6.62,False,False,472152.0,1143.0
+TRK0345,Neon Meadow,Nova Pulse,Silent Paths,r&b,melancholic,2014,160.0,27.0,0.574,0.618,0.298,101.5,-5.38,True,False,474000.0,1227.0
+TRK0346,Velvet Sky,Nova Pulse,Bright Season,electronic,melancholic,2020,267.0,76.0,0.723,0.546,0.696,159.9,-8.62,False,False,1224408.0,2252.0
+TRK0347,Velvet Orbit,Neon Drift,Digital Stories,electronic,uplifting,2016,344.0,6.0,0.504,0.659,0.51,113.3,-8.57,False,False,3301429.0,10593.0
+TRK0348,Rust & Rain,The Velvet Echo,Northern Echoes,folk,melancholic,2003,231.0,83.0,0.573,0.735,0.453,106.9,-7.44,False,True,1579256.0,4789.0
+TRK0349,Electric Bloom,Golden Static,Northern Echoes,hip-hop,calm,2003,241.0,90.0,0.795,,0.363,145.4,-6.14,False,False,50455.0,151.0
+TRK0350,Gravity of You,Violet Noise,Echo Garden,classical,melancholic,2021,193.0,72.0,0.777,0.808,0.474,99.9,-7.54,True,False,1004237.0,3016.0
+TRK0351,Glass Houses,Velvet Orbit,Midnight Horizon,classical,calm,2004,134.0,88.0,0.443,0.815,0.583,103.1,-5.07,False,False,9148707.0,33084.0
+TRK0352,After the Rain,Golden Static,Paper Mirror,folk,melancholic,2025,188.0,59.0,0.466,1.0,0.726,118.3,-8.65,False,False,1071623.0,2769.0
+TRK0353,Lost in Motion,Velvet Orbit,Solar Motion,metal,energetic,2002,166.0,47.0,0.64,0.728,0.0,118.0,-10.82,False,False,151742.0,589.0
+TRK0354,Paper Moon,Luna Waves,Hidden Garden,jazz,energetic,2019,150.0,33.0,0.931,0.722,0.345,124.5,-2.56,False,False,736756.0,676.0
+TRK0355,Velvet Orbit,Static Bloom,Electric Circuit,electronic,dark,2026,293.0,93.0,0.275,0.764,0.553,170.3,-9.01,False,False,132091.0,358.0
+TRK0356,Velvet Orbit,Golden Static,Solar Nights,indie,energetic,2011,950.0,70.0,0.67,0.438,0.499,126.4,-8.92,False,True,2097138.0,6311.0
+TRK0357,Gravity of You,Luna Waves,Lunar Tides,indie,romantic,2001,232.0,20.0,0.372,0.546,0.605,60.0,-7.66,False,False,188816.0,410.0
+TRK0358,Blue Horizon,The Velvet Echo,Golden Lights,hip-hop,dark,2023,201.0,96.0,0.506,0.534,0.576,126.2,-7.33,False,False,586348.0,885.0
+TRK0359,Paper Hearts,Crimson Harbor,Golden Echoes,r&b,dark,2005,207.0,6.0,0.554,0.753,0.456,118.9,-8.47,False,False,210332.0,510.0
+TRK0360,Static Love,Golden Static,Paper Paths,hip-hop,melancholic,2014,258.0,59.0,0.544,0.597,0.409,119.1,-7.54,False,False,296235.0,526.0
+TRK0361,Solar Dance,Velvet Orbit,Midnight Paths,r&b,calm,2026,214.0,20.0,0.524,0.656,0.468,124.1,-7.6,False,False,2771130.0,10203.0
+TRK0362,Blue Horizon,Neon Meadow,Midnight Mirror,folk,uplifting,2020,239.0,67.0,0.621,0.837,0.761,117.3,-7.06,True,False,605496.0,1059.0
+TRK0363,Echoes in Blue,Kira Moon,Paper Fields,dance,uplifting,2001,206.0,42.0,0.524,0.794,0.366,116.7,-13.39,False,False,292108.0,326.0
+TRK0364,Blue Horizon,Blue Meridian,Electric Tides,rock,romantic,2022,200.0,44.0,0.357,0.599,0.507,133.3,-2.8,False,False,153315.0,386.0
+TRK0365,Midnight Signal,Golden Static,Echo Fields,folk,energetic,2004,152.0,68.0,0.76,0.503,0.559,104.4,-7.87,False,False,68949.0,130.0
+TRK0366,Glass Houses,Crimson Harbor,Neon Stories,rock,energetic,2020,126.0,76.0,0.756,0.846,0.848,94.3,-6.05,True,False,136433.0,114.0
+TRK0367,Wildfire Heart,Golden Static,Lunar Circuit,indie,calm,2016,203.0,39.0,0.772,0.777,0.457,193.6,-10.95,True,False,611185.0,1514.0
+TRK0368,Golden Hours,Golden Static,Solar Hours,hip-hop,energetic,2007,218.0,100.0,0.343,0.325,0.721,100.1,-8.68,False,False,1588431.0,3784.0
+TRK0369,Running Through Neon,Midnight Circuit,Bright Waves,rock,uplifting,2011,157.0,50.0,0.674,0.571,0.779,120.5,-9.18,False,False,291739.0,323.0
+TRK0370,Lunar Drift,Nova Pulse,Wild Hours,hip-hop,calm,2003,213.0,17.0,0.742,0.661,0.507,80.6,-3.83,False,False,3040699.0,7881.0
+TRK0371,Silent Machines,Silver Grove,Digital Waves,pop,calm,2026,217.0,1.0,0.434,0.778,0.476,120.9,-8.96,False,True,245426.0,610.0
+TRK0372,Waves of Sound,Luna Waves,Lunar Signal,folk,uplifting,2006,118.0,21.0,0.622,0.803,0.451,94.7,-5.6,False,False,415895.0,1334.0
+TRK0373,Northern Lights,Kira Moon,Velvet Season,pop,dark,2008,174.0,70.0,0.599,0.684,0.466,106.9,-9.13,False,True,164796.0,291.0
+TRK0374,Dancing With Shadows,Kira Moon,Velvet Colors,indie,calm,2013,233.0,54.0,0.952,0.741,0.699,144.1,-8.63,False,False,1606933.0,2203.0
+TRK0375,Blue Horizon,Crimson Harbor,Digital Stories,metal,melancholic,2018,232.0,34.0,0.966,0.642,0.569,129.8,-8.11,False,False,5428979.0,20789.0
+TRK0376,Paper Hearts,Rhythm Theory,Bright Circuit,dance,romantic,2013,163.0,49.0,0.32,0.502,0.569,132.2,-4.29,False,False,77808.0,192.0
+TRK0377,Static Love,Rhythm Theory,Bright Signal,latin,romantic,2013,222.0,84.0,1.0,0.58,0.284,73.7,-12.22,True,False,369247.0,220.0
+TRK0378,Static Love,Solar Motif,Amber Nights,rock,uplifting,2015,261.0,58.0,0.455,0.634,0.317,163.9,-10.79,False,False,2172215.0,7326.0
+TRK0379,Dancing With Shadows,Rhythm Theory,Blue Paths,dance,uplifting,2023,250.0,6.0,0.797,0.623,0.97,88.2,-12.37,False,False,110014.0,131.0
+TRK0380,Velvet Sky,Violet Noise,Blue Circuit,r&b,uplifting,2010,211.0,5.0,0.795,0.272,0.483,156.2,-10.22,True,True,1007873.0,3277.0
+TRK0381,Running Through Neon,The Velvet Echo,Bright Tides,hip-hop,energetic,2022,194.0,49.0,0.441,0.554,0.357,143.5,-9.53,False,False,2071160.0,6147.0
+TRK0382,Rust & Rain,River & Rust,Crimson Mirror,jazz,calm,2021,187.0,41.0,0.709,0.641,0.821,,-11.54,False,False,588924.0,2291.0
+TRK0383,Rust & Rain,Midnight Circuit,Lunar Garden,dance,romantic,2025,236.0,86.0,,0.577,0.579,96.6,-9.34,True,False,989831.0,3840.0
+TRK0384,Velvet Sky,Neon Drift,Digital Fields,indie,energetic,2024,224.0,59.0,0.72,0.583,0.641,121.8,-12.54,False,True,3748973.0,5475.0
+TRK0385,Running Through Neon,Golden Static,Paper Season,hip-hop,melancholic,2021,243.0,76.0,0.662,0.723,0.491,106.2,-10.04,False,False,4607837.0,14665.0
+TRK0386,Midnight Signal,Solar Motif,Electric Garden,latin,energetic,2006,221.0,59.0,0.835,0.425,0.453,118.7,-4.5,True,False,504759.0,812.0
+TRK0387,Paper Hearts,The Velvet Echo,Echo Notes,dance,uplifting,2020,252.0,35.0,0.634,0.321,0.484,111.8,-6.49,False,True,300855.0,813.0
+TRK0388,Crimson Tide,Neon Drift,Lunar Stories,dance,energetic,2019,219.0,66.0,0.59,0.564,0.23,67.0,-7.03,True,False,196422.0,509.0
+TRK0389,Blue Horizon,Nova Pulse,Digital Horizon,dance,energetic,2007,250.0,63.0,0.817,,0.502,146.0,-10.01,True,False,1582728.0,1094.0
+TRK0390,Gravity of You,Static Bloom,Hidden Stories,latin,calm,2018,254.0,73.0,0.724,0.951,0.582,116.0,-11.34,False,False,119497.0,62.0
+TRK0391,Static Love,The Velvet Echo,Lunar Garden,jazz,energetic,2006,179.0,19.0,0.752,0.779,0.909,105.9,-10.35,True,False,409286.0,287.0
+TRK0392,Electric Bloom,Solar Motif,Blue Signal,hip-hop,romantic,2014,134.0,65.0,0.5,0.351,0.538,104.0,-7.61,False,False,604985.0,573.0
+TRK0393,Dancing With Shadows,Rhythm Theory,Bright Nights,r&b,melancholic,2021,284.0,29.0,0.432,0.586,0.03,127.0,-5.33,False,False,310735.0,436.0
+TRK0394,Hidden Frequencies,Velvet Orbit,Northern Paths,hip-hop,uplifting,2005,227.0,80.0,0.518,0.679,0.5,95.7,-5.24,True,False,735130.0,2701.0
+TRK0395,Silver Lining,Solar Motif,Electric Circuit,jazz,calm,2009,138.0,80.0,0.508,0.664,1.0,61.6,-5.92,False,False,9074371.0,21009.0
+TRK0396,Blue Horizon,Violet Noise,Echo Nights,r&b,romantic,2021,183.0,63.0,0.762,0.732,0.702,128.2,-9.34,True,False,472712.0,1555.0
+TRK0397,After the Rain,Rhythm Theory,Wild Lights,dance,romantic,2012,250.0,95.0,0.796,0.456,0.35,131.0,-7.44,False,False,334721.0,1149.0
+TRK0398,Electric Bloom,The Velvet Echo,Glass Nights,electronic,romantic,2025,202.0,54.0,,0.642,0.644,113.0,-8.3,True,True,1650956.0,5072.0
+TRK0399,Lost in Motion,The Velvet Echo,Neon Paths,electronic,dark,2000,192.0,3.0,,0.71,0.364,89.3,-8.0,False,False,703302.0,1315.0
+TRK0400,Golden Hours,Violet Noise,Crimson Dreams,metal,calm,2019,278.0,61.0,0.866,0.787,0.236,120.2,-2.41,False,False,2632039.0,9274.0
+TRK0401,Velvet Orbit,Nova Pulse,Digital Echoes,pop,romantic,2021,168.0,78.0,0.664,0.477,0.447,81.4,-11.91,False,False,647683.0,2006.0
+TRK0402,Lunar Drift,Nova Pulse,Electric Echoes,classical,dark,2024,179.0,11.0,0.472,0.564,0.539,92.3,-8.09,True,False,411159.0,1275.0
+TRK0403,Golden Hours,Luna Waves,Crimson Paths,metal,uplifting,2004,225.0,11.0,0.904,0.116,0.127,99.2,-4.47,False,False,75955.0,278.0
+TRK0404,Velvet Orbit,River & Rust,Lunar Signal,classical,romantic,2026,233.0,28.0,0.609,0.512,0.279,139.1,-11.16,False,False,90971.0,236.0
+TRK0405,Wildfire Heart,Silver Grove,Silent Dreams,indie,romantic,2010,237.0,85.0,0.643,0.53,0.522,108.9,-9.11,False,False,71735.0,169.0
+TRK0406,Glass Houses,Solar Motif,Silent Signal,folk,uplifting,2009,256.0,53.0,0.559,0.436,0.434,106.8,-8.82,False,False,820175.0,2965.0
+TRK0407,Paper Moon,Midnight Circuit,Lunar Mirror,indie,romantic,2009,224.0,98.0,0.46,0.661,0.603,166.9,-8.06,True,False,120756.0,252.0
+TRK0408,Gravity of You,Neon Drift,Digital Garden,metal,uplifting,2017,237.0,88.0,0.356,0.619,0.265,126.8,-11.49,True,False,2150337.0,7183.0
+TRK0409,Rust & Rain,Aurora Keys,Neon Waves,jazz,energetic,2017,203.0,56.0,0.734,0.201,0.67,126.5,-6.01,False,False,558646.0,385.0
+TRK0410,Running Through Neon,The Velvet Echo,Crimson Colors,pop,melancholic,2012,218.0,68.0,0.479,0.671,0.271,108.8,-5.83,False,False,413079.0,208.0
+TRK0411,Electric Bloom,Blue Meridian,Midnight Horizon,classical,energetic,2001,220.0,34.0,,0.454,0.865,103.1,-6.23,False,False,213578.0,502.0
+TRK0412,Echoes in Blue,Neon Drift,Echo Nights,pop,energetic,2026,225.0,10.0,0.425,0.722,0.16,63.3,-9.68,False,False,1071408.0,812.0
+TRK0413,Lost in Motion,Aurora Keys,Crimson Waves,dance,melancholic,2005,250.0,40.0,0.394,0.386,0.291,142.2,-7.28,False,True,223028.0,874.0
+TRK0414,Midnight Signal,Velvet Orbit,Amber Hours,r&b,calm,2002,240.0,60.0,0.712,0.636,0.608,129.2,-9.75,True,False,182788.0,95.0
+TRK0415,Running Through Neon,Paper Lanterns,Echo Dreams,indie,melancholic,2016,217.0,19.0,0.895,0.576,0.869,113.5,-8.33,False,False,1997057.0,6018.0
+TRK0416,City of Echoes,Silver Grove,Amber Echoes,jazz,melancholic,2011,179.0,23.0,0.632,0.688,0.586,114.6,-2.12,False,False,798175.0,1079.0
+TRK0417,Velvet Orbit,Rhythm Theory,Wild Mirror,r&b,romantic,2016,218.0,2.0,0.723,0.654,0.638,136.4,-7.26,False,True,417307.0,1622.0
+TRK0418,Midnight Signal,Blue Meridian,Velvet Motion,electronic,uplifting,2023,214.0,74.0,0.288,0.582,0.524,79.1,-10.47,False,False,1094246.0,2008.0
+TRK0419,Lost in Motion,Static Bloom,Digital Motion,electronic,uplifting,2002,224.0,90.0,0.498,0.338,0.304,103.3,-7.05,False,False,545700.0,325.0
+TRK0420,Glass Houses,Violet Noise,Solar Echoes,jazz,melancholic,2007,314.0,,0.427,0.349,0.417,89.6,-10.88,False,False,823496.0,489.0
+TRK0421,Neon Meadow,River & Rust,Hidden Tides,electronic,calm,2013,191.0,38.0,0.279,0.519,0.265,162.3,-10.5,False,False,220019.0,536.0
+TRK0422,City of Echoes,Paper Lanterns,Bright Echoes,folk,dark,2021,234.0,60.0,0.641,0.628,0.251,139.9,-10.1,False,False,5269460.0,20833.0
+TRK0423,Static Love,Midnight Circuit,Echo Fields,rock,energetic,2016,263.0,97.0,0.216,0.514,0.604,62.9,-8.61,False,False,285620.0,1122.0
+TRK0424,Hidden Frequencies,Kira Moon,Glass Stories,folk,romantic,2010,219.0,,,0.749,0.284,80.2,-5.16,False,False,2992495.0,5029.0
+TRK0425,Northern Lights,Luna Waves,Crimson Tides,indie,melancholic,2016,320.0,30.0,0.523,0.577,0.587,114.7,-6.05,True,False,438995.0,961.0
+TRK0426,Electric Bloom,Neon Meadow,Frozen Circuit,classical,calm,2026,198.0,34.0,0.47,0.447,0.247,106.2,-6.19,False,False,1312976.0,1118.0
+TRK0427,Solar Dance,Rhythm Theory,Glass Tides,rock,romantic,2012,230.0,73.0,0.691,0.577,0.582,84.9,-10.25,True,False,1211834.0,2821.0
+TRK0428,Crimson Tide,Echo Field,Hidden Circuit,indie,calm,2023,179.0,45.0,0.675,0.673,0.417,166.6,-8.85,False,True,1907944.0,4959.0
+TRK0429,Running Through Neon,Midnight Circuit,Crimson Garden,folk,calm,2021,199.0,84.0,0.781,0.692,0.815,125.8,-6.82,True,False,214339.0,296.0
+TRK0430,Silver Lining,Paper Lanterns,Amber Voices,electronic,romantic,2008,226.0,87.0,0.755,0.987,0.588,129.9,-9.07,False,False,1764184.0,4662.0
+TRK0431,Paper Hearts,Rhythm Theory,Solar Horizon,rock,calm,2006,253.0,4.0,0.825,0.503,0.78,100.7,-8.2,False,True,,15029.0
+TRK0432,Static Love,Crimson Harbor,Silent Motion,classical,dark,2020,229.0,73.0,0.62,0.616,0.361,136.1,-6.4,False,False,406540.0,205.0
+TRK0433,Crimson Tide,Static Bloom,Silent Fields,rock,energetic,2005,272.0,37.0,0.675,0.711,0.532,108.5,-8.37,True,False,561393.0,731.0
+TRK0434,Midnight Signal,Violet Noise,Echo Voices,electronic,melancholic,2009,211.0,52.0,0.712,0.626,0.314,110.9,-6.93,False,False,303825.0,375.0
+TRK0435,Paper Moon,Midnight Circuit,Lunar Circuit,jazz,dark,2006,200.0,27.0,0.645,0.535,0.433,133.3,-3.52,False,False,369136.0,345.0
+TRK0436,Midnight Signal,Neon Meadow,Golden Garden,classical,calm,2016,337.0,37.0,0.549,0.336,0.465,77.3,-7.93,False,False,3550380.0,3839.0
+TRK0437,Hidden Frequencies,Neon Drift,Velvet Tides,r&b,dark,2007,233.0,34.0,0.56,0.533,0.368,157.9,-4.55,True,False,179036.0,482.0
+TRK0438,Neon Meadow,Kira Moon,Glass Lights,metal,dark,2017,183.0,6.0,0.473,0.426,0.265,122.6,-6.1,False,False,191697.0,165.0
+TRK0439,Paper Hearts,Silver Grove,Lunar Voices,latin,uplifting,2025,184.0,79.0,0.696,0.302,0.223,,-11.17,False,True,3178726.0,9806.0
+TRK0440,Dancing With Shadows,Rhythm Theory,Bright Signal,pop,calm,2022,173.0,15.0,0.603,0.479,0.029,91.1,-10.26,False,False,1074110.0,3872.0
+TRK0441,Velvet Orbit,Crimson Harbor,Amber Garden,indie,dark,2025,257.0,38.0,0.501,0.431,0.298,94.9,-9.58,True,False,5567225.0,20838.0
+TRK0442,Golden Hours,Midnight Circuit,Blue Mirror,pop,uplifting,2000,199.0,20.0,0.501,0.741,0.652,89.0,-9.64,False,True,329232.0,925.0
+TRK0443,Midnight Signal,Neon Meadow,Hidden Nights,pop,dark,2012,221.0,17.0,0.402,0.744,0.184,124.3,-7.73,True,False,620890.0,739.0
+TRK0444,Wildfire Heart,Silver Grove,Velvet Waves,hip-hop,calm,2005,212.0,38.0,0.796,0.458,0.233,119.6,-5.96,False,False,261256.0,209.0
+TRK0445,Glass Houses,Kira Moon,Golden Tides,r&b,dark,2024,248.0,92.0,0.634,0.581,0.896,106.4,-4.36,True,False,632624.0,830.0
+TRK0446,Waves of Sound,Kira Moon,Neon Circuit,latin,energetic,2019,177.0,95.0,0.465,0.277,0.386,92.6,-6.73,False,False,76764.0,297.0
+TRK0447,Golden Hours,Velvet Orbit,Hidden Garden,folk,romantic,2008,167.0,39.0,0.766,0.536,0.587,86.3,-8.61,False,False,1147906.0,4440.0
+TRK0448,Rust & Rain,Kira Moon,Bright Colors,r&b,melancholic,2015,225.0,51.0,0.519,0.706,0.655,116.8,-12.71,False,False,771291.0,1417.0
+TRK0449,Glass Houses,Neon Meadow,Northern Waves,folk,romantic,2016,242.0,99.0,0.367,0.787,0.659,106.4,-7.32,False,False,507215.0,832.0
+TRK0450,Lost in Motion,Static Bloom,Golden Dreams,hip-hop,romantic,2013,230.0,24.0,0.804,0.495,0.2,100.9,-7.44,False,False,351723.0,804.0
+TRK0451,Rust & Rain,The Velvet Echo,Crimson Colors,latin,energetic,2012,179.0,95.0,0.523,0.83,0.471,156.7,-7.04,False,False,201949.0,307.0
+TRK0452,Neon Meadow,Echo Field,Neon Season,latin,romantic,2001,245.0,11.0,0.546,0.342,0.18,115.9,-2.23,False,False,1203187.0,4727.0
+TRK0453,Wildfire Heart,Violet Noise,Midnight Horizon,rock,uplifting,2012,182.0,23.0,0.627,0.393,1.0,149.8,-4.4,False,False,149015.0,190.0
+TRK0454,Running Through Neon,Midnight Circuit,Electric Motion,jazz,melancholic,2009,192.0,34.0,0.826,0.765,0.185,104.7,-5.54,False,True,948925.0,1700.0
+TRK0455,Hidden Frequencies,Blue Meridian,Echo Voices,folk,calm,2022,173.0,4.0,0.624,0.948,0.3,124.1,-9.91,False,False,5293004.0,10601.0
+TRK0456,Amber Nights,Violet Noise,Midnight Stories,jazz,uplifting,2023,274.0,82.0,0.404,0.724,0.301,116.6,-8.78,False,False,2769213.0,2597.0
+TRK0457,Gravity of You,Midnight Circuit,Bright Echoes,latin,energetic,2020,244.0,86.0,0.718,0.622,0.206,75.6,-7.74,False,False,103193.0,190.0
+TRK0458,Waves of Sound,Violet Noise,Solar Echoes,dance,melancholic,2000,242.0,39.0,0.533,0.213,0.804,153.7,-9.44,False,False,299416.0,1048.0
+TRK0459,Solar Dance,Velvet Orbit,Crimson Notes,jazz,romantic,2022,271.0,84.0,0.96,0.246,1.0,114.6,-6.25,False,False,859062.0,852.0
+TRK0460,Midnight Signal,Midnight Circuit,Blue Garden,pop,melancholic,2010,342.0,78.0,0.62,0.655,0.42,136.7,-6.61,False,True,500163.0,1272.0
+TRK0461,Silver Lining,Neon Drift,Amber Fields,indie,uplifting,2011,138.0,81.0,0.218,0.562,0.243,99.2,-10.22,False,False,115920.0,223.0
+TRK0462,Gravity of You,Midnight Circuit,Lunar Voices,hip-hop,melancholic,2025,182.0,81.0,0.684,0.42,0.05,113.9,-4.51,False,False,825585.0,906.0
+TRK0463,Static Love,Golden Static,Neon Circuit,jazz,uplifting,2023,187.0,58.0,0.97,0.642,0.469,96.3,-7.24,False,False,534444.0,290.0
+TRK0464,Northern Lights,Luna Waves,Midnight Fields,r&b,energetic,2001,177.0,12.0,0.904,0.652,0.454,148.9,-11.82,False,False,4438193.0,6465.0
+TRK0465,Running Through Neon,Neon Meadow,Digital Fields,jazz,dark,2009,167.0,93.0,0.95,0.809,0.383,125.8,-7.63,False,False,408991.0,293.0
+TRK0466,Rust & Rain,Paper Lanterns,Golden Paths,hip-hop,romantic,2020,202.0,61.0,0.436,0.656,0.566,127.2,-6.8,True,False,1952856.0,3552.0
+TRK0467,Gravity of You,Violet Noise,Wild Tides,electronic,calm,2014,160.0,91.0,0.784,0.863,0.603,152.0,-5.07,False,False,134081.0,447.0
+TRK0468,Hidden Frequencies,Echo Field,Paper Motion,metal,calm,2006,,96.0,0.49,0.632,0.588,146.9,-8.34,False,True,174414.0,527.0
+TRK0469,Electric Bloom,Neon Meadow,Amber Fields,pop,dark,2014,217.0,19.0,0.66,0.608,0.454,137.1,-5.43,False,False,1195205.0,4561.0
+TRK0470,Neon Meadow,Nova Pulse,Midnight Garden,hip-hop,romantic,2023,237.0,41.0,0.391,0.832,0.289,82.5,-7.03,False,False,1779964.0,3550.0
+TRK0471,Static Love,Static Bloom,Digital Fields,latin,romantic,2006,238.0,20.0,0.504,0.444,0.66,100.6,-10.79,False,False,188503.0,561.0
+TRK0472,Crimson Tide,Midnight Circuit,Glass Colors,rock,energetic,2020,242.0,6.0,0.498,1.0,0.523,92.9,-11.04,False,False,554868.0,1570.0
+TRK0473,Northern Lights,Silver Grove,Velvet Notes,indie,romantic,2019,198.0,97.0,0.782,,0.707,136.2,-4.69,False,False,118215.0,149.0
+TRK0474,Wildfire Heart,Silver Grove,Electric Dreams,hip-hop,uplifting,2023,310.0,93.0,0.764,0.702,0.686,122.3,-4.51,False,True,442705.0,692.0
+TRK0475,Waves of Sound,Kira Moon,Bright Lights,rock,energetic,2008,226.0,94.0,0.67,0.73,0.221,83.2,-6.69,False,False,1356767.0,3194.0
+TRK0476,Lunar Drift,Luna Waves,Lunar Horizon,jazz,melancholic,2005,131.0,89.0,0.377,0.987,0.219,113.3,-3.76,False,False,334886.0,1101.0
+TRK0477,Solar Dance,The Velvet Echo,Solar Colors,classical,melancholic,2014,170.0,65.0,0.564,0.781,0.361,80.6,-4.86,False,False,410882.0,870.0
+TRK0478,Running Through Neon,Paper Lanterns,Paper Dreams,hip-hop,uplifting,2014,137.0,53.0,0.486,0.325,0.298,116.7,-5.79,True,False,155940.0,202.0
+TRK0479,Waves of Sound,Aurora Keys,Electric Horizon,pop,calm,2011,216.0,100.0,0.777,0.897,0.679,76.6,-9.78,False,False,264820.0,1053.0
+TRK0480,Midnight Signal,Paper Lanterns,Velvet Hours,rock,melancholic,2021,210.0,56.0,0.832,0.565,0.594,131.2,-3.17,True,False,3737479.0,3381.0
+TRK0481,Lost in Motion,Paper Lanterns,Silent Notes,r&b,dark,2021,194.0,65.0,0.81,0.65,0.751,127.4,-6.16,False,True,585498.0,2252.0
+TRK0482,Crimson Tide,Solar Motif,Neon Season,latin,energetic,2006,305.0,22.0,0.484,0.387,0.603,165.7,-8.46,False,True,179416.0,598.0
+TRK0483,Velvet Sky,Rhythm Theory,Crimson Horizon,hip-hop,dark,2021,240.0,75.0,0.127,0.73,0.564,139.2,-9.17,False,False,382220.0,1313.0
+TRK0484,Lunar Drift,Violet Noise,Golden Hours,electronic,dark,2006,248.0,82.0,0.302,0.506,0.772,107.4,-6.86,False,False,93230.0,306.0
+TRK0485,Paper Moon,Paper Lanterns,Velvet Season,indie,dark,2011,173.0,68.0,0.876,0.649,0.619,138.5,-11.68,False,False,177092.0,218.0
+TRK0486,Echoes in Blue,Crimson Harbor,Digital Hours,indie,romantic,2000,170.0,50.0,0.548,0.576,0.534,83.1,-5.75,True,False,2412982.0,6549.0
+TRK0487,Silent Machines,Violet Noise,Silent Fields,hip-hop,dark,2009,217.0,20.0,0.485,0.996,0.831,93.9,-9.88,False,False,,1455.0
+TRK0488,Glass Houses,Echo Field,Neon Signal,pop,dark,2025,223.0,4.0,0.916,1.0,0.544,126.3,-6.57,False,False,4324483.0,13449.0
+TRK0489,Static Love,Luna Waves,Golden Signal,classical,uplifting,2011,131.0,63.0,0.848,0.639,0.456,64.0,-8.8,True,False,486561.0,706.0
+TRK0490,Brighter Than Before,Blue Meridian,Blue Colors,indie,melancholic,2019,207.0,69.0,0.624,0.642,0.344,117.1,-8.16,True,False,519397.0,589.0
+TRK0491,Neon Meadow,Echo Field,Crimson Echoes,indie,melancholic,2002,216.0,78.0,0.567,0.559,0.668,92.5,-9.39,False,False,1093598.0,1803.0
+TRK0492,Blue Horizon,Rhythm Theory,Solar Stories,electronic,romantic,2017,205.0,96.0,0.596,0.84,0.78,120.5,-7.9,False,False,28571.0,62.0
+TRK0493,Static Love,Neon Drift,Neon Mirror,dance,calm,2010,178.0,50.0,0.661,0.568,0.509,91.1,-2.78,False,False,677005.0,1698.0
+TRK0494,Brighter Than Before,Midnight Circuit,Lunar Season,r&b,uplifting,2020,191.0,83.0,0.908,0.55,0.795,128.6,-4.04,True,False,512018.0,1756.0
+TRK0495,Lost in Motion,Rhythm Theory,Velvet Hours,jazz,dark,2025,207.0,72.0,,0.816,0.106,118.5,-6.61,False,False,2770789.0,8843.0
+TRK0496,Northern Lights,Violet Noise,Velvet Waves,hip-hop,romantic,2014,219.0,28.0,0.751,0.528,0.508,153.0,-7.56,False,False,1561484.0,4476.0
+TRK0497,Midnight Signal,Rhythm Theory,Echo Lights,folk,calm,2002,242.0,85.0,0.83,0.623,0.512,118.2,-5.39,True,False,155273.0,221.0
+TRK0498,Dancing With Shadows,Aurora Keys,Amber Voices,latin,melancholic,2012,264.0,6.0,0.409,0.33,0.367,98.8,-4.68,True,True,2118783.0,4611.0
+TRK0499,Neon Meadow,Velvet Orbit,Solar Mirror,pop,melancholic,2003,202.0,60.0,0.756,0.764,1.0,111.8,-9.57,False,True,,678.0
+TRK0500,Northern Lights,Rhythm Theory,Frozen Mirror,dance,romantic,2012,194.0,95.0,0.567,0.999,0.506,84.4,-7.69,False,False,199806.0,264.0

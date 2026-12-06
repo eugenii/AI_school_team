@@ -1,0 +1,19 @@
+﻿Поле,Тип,Описание
+track_id,string,Уникальный идентификатор трека
+title,string,Название трека
+artist,string,Исполнитель или группа
+album,string,Название альбома
+genre,categorical,"Основной жанр: pop, rock, hip-hop и др."
+mood,categorical,Преобладающее настроение трека
+release_year,integer,"Год релиза, 2000–2026"
+duration_sec,integer,Длительность в секундах; есть редкие выбросы
+popularity,integer,Условная популярность от 1 до 100; есть пропуски
+danceability,float,Танцевальность от 0 до 1; есть пропуски
+energy,float,Энергичность от 0 до 1; есть пропуски
+valence,float,Позитивность/настроение от 0 до 1
+tempo_bpm,float,Темп в ударах в минуту; есть пропуски
+loudness_db,float,"Громкость в дБ, отрицательные значения"
+explicit,boolean,Есть ли ненормативная лексика: True/False
+is_live,boolean,Является ли запись концертной
+streams,integer,Число прослушиваний; есть пропуски и выбросы
+playlist_adds,integer,Число добавлений в плейлисты
